@@ -173,13 +173,7 @@ export default function CategoryProducts({
 
   return (
     <main className="mx-auto max-w-6xl px-5 py-8 sm:py-12">
-      <nav className="mb-5 flex items-center gap-2 text-sm text-[#62685F]">
-        <Link to="/" className="text-[#465640] hover:underline">
-          Home
-        </Link>
-        <span>/</span>
-        <span>{title}</span>
-      </nav>
+      <nav className="mb-5 flex items-center gap-2 text-sm text-[#62685F]"></nav>
 
       <header className="relative isolate overflow-hidden rounded-2xl border border-[#D5DCCF] bg-[#F4F0E8]">
         <ProductImage

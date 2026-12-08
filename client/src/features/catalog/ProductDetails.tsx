@@ -79,10 +79,6 @@ export default function ProductDetails({ productId }: { productId: string }) {
 
   return (
     <main className="mx-auto max-w-6xl px-5 py-8 sm:py-12">
-      <Link to="/" className="text-sm text-[#465640] hover:underline">
-        Home
-      </Link>
-
       {state.status === "loading" && (
         <div className="pointer-events-none fixed inset-0 grid place-items-center">
           <LoadingIndicator className="mt-6" />

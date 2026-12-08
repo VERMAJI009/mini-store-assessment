@@ -39,10 +39,7 @@ export default function OrdersPage() {
 
   return (
     <main className="mx-auto max-w-4xl px-5 py-8 sm:py-12">
-      <Link to="/account" className="text-sm text-[#465640] hover:underline">
-        Back to account
-      </Link>
-      <h1 className="mt-4 text-3xl font-semibold tracking-tight">My orders</h1>
+      <h1 className=" text-3xl font-semibold tracking-tight">My orders</h1>
 
       {auth.status === "loading" && <LoadingIndicator className="mt-5" />}
 
@@ -122,7 +119,10 @@ function OrderHistory() {
     return (
       <div className="mt-6 rounded-xl border border-[#E4E6DF] bg-white p-5">
         <p>You haven’t placed any orders with this account yet.</p>
-        <Link to="/shop" className="mt-3 inline-block text-[#465640] underline">
+        <Link
+          to="/"
+          className="mt-4 inline-flex items-center rounded-lg bg-[#465640] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#364530]"
+        >
           Browse the shop
         </Link>
       </div>
