@@ -1,9 +1,10 @@
 import { useEffect, useState, type SubmitEvent } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link, useNavigate, Navigate } from "react-router";
 import { useAuth } from "../features/auth/authContext";
 import { clearCart } from "../features/cart/cartSlice";
 import ProductImage from "../components/ui/ProductImage";
 import { useAppDispatch, useAppSelector } from "../store";
+import LoadingIndicator from "../components/ui/LoadingIndicator";
 
 const deliveryFields = [
   { name: "fullName", label: "Full name", type: "text", autoComplete: "name" },
@@ -63,7 +64,7 @@ export default function CheckoutPage() {
     0,
   );
 
-  const { auth } = useAuth();
+  const { auth, retryProfile } = useAuth();
 
   const userId = auth.status === "signed-in" ? auth.user.id : undefined;
 
@@ -112,7 +113,7 @@ export default function CheckoutPage() {
 
   async function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (isSubmitting || items.length === 0) return;
+    if (!userId || isSubmitting || items.length === 0) return;
 
     const form = new FormData(event.currentTarget);
     const delivery = Object.fromEntries(
@@ -138,6 +139,11 @@ export default function CheckoutPage() {
           })),
         }),
       });
+
+      if (response.status === 401) {
+        navigate("/sign-in?next=checkout", { replace: true });
+        return;
+      }
 
       if (!response.ok) {
         const problem: OrderError | null = await response
@@ -166,6 +172,32 @@ export default function CheckoutPage() {
     } finally {
       setIsSubmitting(false);
     }
+  }
+
+  if (auth.status === "signed-out") {
+    return <Navigate to="/sign-in?next=checkout" replace />;
+  }
+
+  if (auth.status === "loading") {
+    return (
+      <main className="mx-auto w-full max-w-6xl px-5 py-8">
+        <LoadingIndicator />
+      </main>
+    );
+  }
+
+  if (auth.status === "error") {
+    return (
+      <main className="mx-auto w-full max-w-md px-5 py-12">
+        <p>{auth.message}</p>
+        <button
+          onClick={retryProfile}
+          className="mt-3 rounded-lg bg-[#465640] px-4 py-2 text-sm font-medium text-white hover:bg-[#364530]"
+        >
+          Try again
+        </button>
+      </main>
+    );
   }
 
   return (

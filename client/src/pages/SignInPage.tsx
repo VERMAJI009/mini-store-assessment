@@ -1,10 +1,13 @@
 import { useState, type SubmitEvent } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link, useNavigate, useSearchParams } from "react-router";
 import { useAuth } from "../features/auth/authContext";
 
 export default function SignInPage() {
   const { signIn } = useAuth();
   const navigate = useNavigate();
+
+  const [searchParams] = useSearchParams();
+  const returnToCheckout = searchParams.get("next") === "checkout";
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -20,7 +23,7 @@ export default function SignInPage() {
 
     try {
       await signIn(email.trim(), password);
-      navigate("/account", { replace: true });
+      navigate(returnToCheckout ? "/checkout" : "/account", { replace: true });
     } catch (error) {
       setError(
         error instanceof Error && !(error instanceof TypeError)
@@ -75,7 +78,10 @@ export default function SignInPage() {
 
         <p className="mt-5 text-center text-sm text-[#62685F]">
           New here?{" "}
-          <Link to="/sign-up" className="font-medium text-[#465640] underline">
+          <Link
+            to={returnToCheckout ? "/sign-up?next=checkout" : "/sign-up"}
+            className="font-medium text-[#465640] underline"
+          >
             Create an account
           </Link>
         </p>

@@ -2,8 +2,11 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { AuthContext } from "./authContext";
 import { fetchProfile, loginUser, logoutUser } from "./authApi";
 import type { AuthState } from "./authType";
+import { useAppDispatch } from "../../store";
+import { clearCart } from "../cart/cartSlice";
 
 export function AuthProvider({ children }: { children: ReactNode }) {
+  const dispatch = useAppDispatch();
   const [auth, setAuth] = useState<AuthState>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const profileRequest = useRef<AbortController | null>(null);
@@ -47,6 +50,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   async function signOut() {
     await logoutUser();
+    dispatch(clearCart());
 
     profileRequest.current?.abort();
     setAuth({ status: "signed-out" });

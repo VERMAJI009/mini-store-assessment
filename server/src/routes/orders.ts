@@ -82,6 +82,12 @@ ordersRouter.get("/latest-delivery", (req, res) => {
 });
 
 ordersRouter.post("/", (req, res) => {
+  const userId = req.session.userId;
+
+  if (!userId) {
+    res.status(401).json({ message: "Please sign in to place an order." });
+    return;
+  }
   const result = orderSchema.safeParse(req.body);
 
   if (!result.success) {
@@ -136,7 +142,7 @@ ordersRouter.post("/", (req, res) => {
   const deliveryFee = 0;
 
   const order = createOrder({
-    userId: req.session.userId,
+    userId,
     delivery,
     items: orderItems,
     subtotal,
