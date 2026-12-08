@@ -1,0 +1,1002 @@
+[
+  {
+    "productId": 1,
+    "name": "Linen Notebook",
+    "category": "stationery",
+    "price": 449,
+    "description": "A ruled notebook for everyday ideas and notes.",
+    "material": "Linen and paper",
+    "dimensions": "A5",
+    "stock": 12
+  },
+  {
+    "productId": 2,
+    "name": "Weekly Planner",
+    "category": "stationery",
+    "price": 549,
+    "description": "An undated planner with space for priorities.",
+    "material": "Paper",
+    "dimensions": "17 × 24 cm",
+    "stock": 8
+  },
+  {
+    "productId": 3,
+    "name": "Pocket Journal",
+    "category": "stationery",
+    "price": 249,
+    "description": "A compact blank journal for quick notes on the go.",
+    "material": "Paper",
+    "dimensions": "A6",
+    "stock": 15
+  },
+  {
+    "productId": 4,
+    "name": "Dotted Journal",
+    "category": "stationery",
+    "price": 499,
+    "description": "A dot grid journal for lists and sketches.",
+    "material": "Paper",
+    "dimensions": "A5",
+    "stock": 11
+  },
+  {
+    "productId": 5,
+    "name": "Everyday Pen Set",
+    "category": "stationery",
+    "price": 349,
+    "description": "Three black ink pens with a fine point.",
+    "material": "Aluminium and plastic",
+    "dimensions": "3 pens, 0.5 mm",
+    "stock": 18
+  },
+  {
+    "productId": 6,
+    "name": "Sticky Note Set",
+    "category": "stationery",
+    "price": 199,
+    "description": "Four pads in muted colours for reminders.",
+    "material": "Paper",
+    "dimensions": "4 pads, 50 sheets each",
+    "stock": 20
+  },
+  {
+    "productId": 7,
+    "name": "Monthly Desk Pad",
+    "category": "stationery",
+    "price": 399,
+    "description": "A tear-off monthly planner for your desk.",
+    "material": "Paper",
+    "dimensions": "A4",
+    "stock": 10
+  },
+  {
+    "productId": 8,
+    "name": "Brass Ruler",
+    "category": "stationery",
+    "price": 299,
+    "description": "A slim ruler with etched centimetre marks.",
+    "material": "Brass",
+    "dimensions": "15 cm",
+    "stock": 9
+  },
+  {
+    "productId": 9,
+    "name": "Index Card Set",
+    "category": "stationery",
+    "price": 229,
+    "description": "Unruled cards for flashcards and quick lists.",
+    "material": "Card stock",
+    "dimensions": "50 cards, 8 × 13 cm",
+    "stock": 16
+  },
+  {
+    "productId": 10,
+    "name": "Cotton Pencil Pouch",
+    "category": "stationery",
+    "price": 379,
+    "description": "A zip pouch for pens, pencils, and a short ruler.",
+    "material": "Cotton canvas",
+    "dimensions": "20 × 7 cm",
+    "stock": 6
+  },
+  {
+    "productId": 11,
+    "name": "Oak Desk Organiser",
+    "category": "desk-organisation",
+    "price": 999,
+    "description": "Three compartments for pens and small desk items.",
+    "material": "Oak",
+    "dimensions": "23 × 12 × 10 cm",
+    "stock": 7
+  },
+  {
+    "productId": 12,
+    "name": "Felt Desk Mat",
+    "category": "desk-organisation",
+    "price": 749,
+    "description": "A soft mat with room for a keyboard and mouse.",
+    "material": "Felt",
+    "dimensions": "60 × 30 cm",
+    "stock": 11
+  },
+  {
+    "productId": 13,
+    "name": "Cable Clip Set",
+    "category": "desk-organisation",
+    "price": 249,
+    "description": "Five reusable clips that hold charging cables in place.",
+    "material": "Silicone",
+    "dimensions": "5 clips, 2 cm each",
+    "stock": 20
+  },
+  {
+    "productId": 14,
+    "name": "Walnut Pen Holder",
+    "category": "desk-organisation",
+    "price": 649,
+    "description": "An upright holder for pens and pencils.",
+    "material": "Walnut",
+    "dimensions": "8 × 8 × 10 cm",
+    "stock": 9
+  },
+  {
+    "productId": 15,
+    "name": "Stackable Paper Tray",
+    "category": "desk-organisation",
+    "price": 899,
+    "description": "A low tray that fits A4 paper and folders.",
+    "material": "Powder-coated steel",
+    "dimensions": "32 × 24 × 6 cm",
+    "stock": 8
+  },
+  {
+    "productId": 16,
+    "name": "Cork Pinboard",
+    "category": "desk-organisation",
+    "price": 599,
+    "description": "A compact board for notes and reminders.",
+    "material": "Cork",
+    "dimensions": "30 × 40 cm",
+    "stock": 5
+  },
+  {
+    "productId": 17,
+    "name": "Bamboo Monitor Stand",
+    "category": "desk-organisation",
+    "price": 1499,
+    "description": "Raises a monitor and leaves room underneath for a keyboard.",
+    "material": "Bamboo",
+    "dimensions": "49 × 21 × 9 cm",
+    "stock": 6
+  },
+  {
+    "productId": 18,
+    "name": "Magnetic Clip Dish",
+    "category": "desk-organisation",
+    "price": 399,
+    "description": "A small dish that keeps paper clips together.",
+    "material": "Steel and magnet",
+    "dimensions": "9 cm diameter",
+    "stock": 14
+  },
+  {
+    "productId": 19,
+    "name": "Desktop File Holder",
+    "category": "desk-organisation",
+    "price": 849,
+    "description": "Keeps notebooks and folders upright.",
+    "material": "Powder-coated steel",
+    "dimensions": "26 × 10 × 29 cm",
+    "stock": 7
+  },
+  {
+    "productId": 20,
+    "name": "Oak Phone Stand",
+    "category": "desk-organisation",
+    "price": 549,
+    "description": "An angled stand for a phone on your desk.",
+    "material": "Oak",
+    "dimensions": "8 × 9 × 10 cm",
+    "stock": 10
+  },
+  {
+    "productId": 21,
+    "name": "Sand Ceramic Mug",
+    "category": "drinkware",
+    "price": 599,
+    "description": "A matte mug for morning tea or coffee.",
+    "material": "Ceramic",
+    "dimensions": "300 ml",
+    "stock": 14
+  },
+  {
+    "productId": 22,
+    "name": "Glass Tumbler",
+    "category": "drinkware",
+    "price": 399,
+    "description": "A clear drinking glass with a weighted base.",
+    "material": "Glass",
+    "dimensions": "280 ml",
+    "stock": 10
+  },
+  {
+    "productId": 23,
+    "name": "Speckled Espresso Cup",
+    "category": "drinkware",
+    "price": 349,
+    "description": "A small speckled cup for an espresso.",
+    "material": "Stoneware",
+    "dimensions": "90 ml",
+    "stock": 12
+  },
+  {
+    "productId": 24,
+    "name": "Tall Ribbed Glass",
+    "category": "drinkware",
+    "price": 449,
+    "description": "A tall glass with a ribbed grip.",
+    "material": "Glass",
+    "dimensions": "420 ml",
+    "stock": 13
+  },
+  {
+    "productId": 25,
+    "name": "Insulated Travel Cup",
+    "category": "drinkware",
+    "price": 1099,
+    "description": "A double-wall cup with a removable lid.",
+    "material": "Stainless steel",
+    "dimensions": "350 ml",
+    "stock": 8
+  },
+  {
+    "productId": 26,
+    "name": "Borosilicate Tea Cup",
+    "category": "drinkware",
+    "price": 549,
+    "description": "A clear handled cup for hot tea.",
+    "material": "Borosilicate glass",
+    "dimensions": "250 ml",
+    "stock": 9
+  },
+  {
+    "productId": 27,
+    "name": "Stoneware Tea Set",
+    "category": "drinkware",
+    "price": 1399,
+    "description": "A small teapot and two matching cups.",
+    "material": "Stoneware",
+    "dimensions": "500 ml pot, two 120 ml cups",
+    "stock": 5
+  },
+  {
+    "productId": 28,
+    "name": "Glass Water Carafe",
+    "category": "drinkware",
+    "price": 899,
+    "description": "A slender carafe for the table or bedside.",
+    "material": "Glass",
+    "dimensions": "800 ml",
+    "stock": 6
+  },
+  {
+    "productId": 29,
+    "name": "Cork Coaster Set",
+    "category": "drinkware",
+    "price": 279,
+    "description": "Four cork coasters to protect your surfaces.",
+    "material": "Cork",
+    "dimensions": "4 pieces, 10 cm diameter",
+    "stock": 17
+  },
+  {
+    "productId": 30,
+    "name": "Ceramic Coaster Set",
+    "category": "drinkware",
+    "price": 499,
+    "description": "Four matte ceramic coasters with cork backing.",
+    "material": "Ceramic and cork",
+    "dimensions": "4 pieces, 9 cm diameter",
+    "stock": 10
+  },
+  {
+    "productId": 31,
+    "name": "Everyday Bud Vase",
+    "category": "small-decor",
+    "price": 799,
+    "description": "A small ceramic vase for a single stem.",
+    "material": "Ceramic",
+    "dimensions": "7 × 13 cm",
+    "stock": 5
+  },
+  {
+    "productId": 32,
+    "name": "Oak Photo Frame",
+    "category": "small-decor",
+    "price": 899,
+    "description": "A simple oak frame for a favourite photo.",
+    "material": "Oak and glass",
+    "dimensions": "Fits a 10 × 15 cm photo",
+    "stock": 0
+  },
+  {
+    "productId": 33,
+    "name": "Mini Ceramic Planter",
+    "category": "small-decor",
+    "price": 599,
+    "description": "A glazed planter with a matching saucer.",
+    "material": "Ceramic",
+    "dimensions": "10 × 10 cm",
+    "stock": 8
+  },
+  {
+    "productId": 34,
+    "name": "Linen Cushion Cover",
+    "category": "small-decor",
+    "price": 849,
+    "description": "A plain linen cover with a concealed zip.",
+    "material": "Linen",
+    "dimensions": "45 × 45 cm",
+    "stock": 10
+  },
+  {
+    "productId": 35,
+    "name": "Wooden Catchall Tray",
+    "category": "small-decor",
+    "price": 999,
+    "description": "A shallow tray for keys and jewellery.",
+    "material": "Acacia wood",
+    "dimensions": "24 × 13 × 2 cm",
+    "stock": 7
+  },
+  {
+    "productId": 36,
+    "name": "Amber Glass Candle",
+    "category": "small-decor",
+    "price": 699,
+    "description": "A lightly scented candle in an amber jar.",
+    "material": "Soy wax and glass",
+    "dimensions": "150 g",
+    "stock": 12
+  },
+  {
+    "productId": 37,
+    "name": "Stoneware Bookend Set",
+    "category": "small-decor",
+    "price": 1299,
+    "description": "Two sculpted bookends for a short row of books.",
+    "material": "Stoneware",
+    "dimensions": "2 pieces, 11 × 9 × 15 cm each",
+    "stock": 6
+  },
+  {
+    "productId": 38,
+    "name": "Ceramic Tealight Holder",
+    "category": "small-decor",
+    "price": 349,
+    "description": "A low holder sized for a standard tealight.",
+    "material": "Ceramic",
+    "dimensions": "8 × 4 cm",
+    "stock": 13
+  },
+  {
+    "productId": 39,
+    "name": "Dried Botanical Bundle",
+    "category": "small-decor",
+    "price": 499,
+    "description": "A small bunch of preserved stems for a vase.",
+    "material": "Dried botanicals",
+    "dimensions": "Approx. 28 cm tall",
+    "stock": 9
+  },
+  {
+    "productId": 40,
+    "name": "Woven Storage Basket",
+    "category": "small-decor",
+    "price": 749,
+    "description": "A compact basket for a shelf or side table.",
+    "material": "Seagrass",
+    "dimensions": "19 × 15 × 12 cm",
+    "stock": 7
+  },
+  {
+    "productId": 41,
+    "name": "Graph Paper Notebook",
+    "category": "stationery",
+    "price": 349,
+    "description": "A5 grid pages for diagrams and sketches.",
+    "material": "Paper",
+    "dimensions": "15 × 21 cm",
+    "stock": 14
+  },
+  {
+    "productId": 42,
+    "name": "Sage Spiral Notebook",
+    "category": "stationery",
+    "price": 329,
+    "description": "A soft sage notebook that lies flat on the desk.",
+    "material": "Paper and steel",
+    "dimensions": "15 × 21 cm",
+    "stock": 12
+  },
+  {
+    "productId": 43,
+    "name": "Letter Writing Set",
+    "category": "stationery",
+    "price": 479,
+    "description": "Cream writing sheets paired with matching envelopes.",
+    "material": "Paper",
+    "dimensions": "15 × 21 cm",
+    "stock": 9
+  },
+  {
+    "productId": 44,
+    "name": "Vellum Page Markers",
+    "category": "stationery",
+    "price": 189,
+    "description": "Translucent tabs for marking pages without covering text.",
+    "material": "Vellum and adhesive",
+    "dimensions": "1.2 × 4.5 cm per tab",
+    "stock": 21
+  },
+  {
+    "productId": 45,
+    "name": "Brush Pen Trio",
+    "category": "stationery",
+    "price": 429,
+    "description": "Three muted brush pens for lettering and sketches.",
+    "material": "Plastic and water-based ink",
+    "dimensions": "14 cm per pen",
+    "stock": 16
+  },
+  {
+    "productId": 46,
+    "name": "Mechanical Pencil",
+    "category": "stationery",
+    "price": 379,
+    "description": "A metal-bodied pencil with a knurled grip and 0.5 mm lead.",
+    "material": "Aluminium and graphite",
+    "dimensions": "14 cm",
+    "stock": 13
+  },
+  {
+    "productId": 47,
+    "name": "Kneaded Eraser",
+    "category": "stationery",
+    "price": 149,
+    "description": "A pliable eraser that lifts graphite from drawings.",
+    "material": "Synthetic rubber",
+    "dimensions": "4 × 3 × 1 cm",
+    "stock": 20
+  },
+  {
+    "productId": 48,
+    "name": "Washi Tape Trio",
+    "category": "stationery",
+    "price": 299,
+    "description": "Three muted paper tapes for wrapping and journaling.",
+    "material": "Rice paper and adhesive",
+    "dimensions": "1.5 cm × 5 m per roll",
+    "stock": 18
+  },
+  {
+    "productId": 49,
+    "name": "Undated Habit Tracker",
+    "category": "stationery",
+    "price": 329,
+    "description": "A tear-off pad with a weekly grid for everyday habits.",
+    "material": "Paper",
+    "dimensions": "15 × 21 cm",
+    "stock": 12
+  },
+  {
+    "productId": 50,
+    "name": "Kraft Document Folder",
+    "category": "stationery",
+    "price": 229,
+    "description": "A tabbed folder for storing loose A4 sheets.",
+    "material": "Kraft cardstock",
+    "dimensions": "24 × 32 cm",
+    "stock": 14
+  },
+  {
+    "productId": 51,
+    "name": "Archival Fine Liner Set",
+    "category": "stationery",
+    "price": 549,
+    "description": "Four fine liners in varying tip widths for line drawings.",
+    "material": "Plastic and pigment ink",
+    "dimensions": "14 cm per pen",
+    "stock": 8
+  },
+  {
+    "productId": 52,
+    "name": "Watercolour Postcard Pad",
+    "category": "stationery",
+    "price": 449,
+    "description": "Twelve textured cards for painting and posting.",
+    "material": "Cotton-blend paper",
+    "dimensions": "10 × 15 cm",
+    "stock": 10
+  },
+  {
+    "productId": 53,
+    "name": "Brass Page Clip",
+    "category": "stationery",
+    "price": 259,
+    "description": "A slim clip that holds an open notebook flat.",
+    "material": "Brass",
+    "dimensions": "5 × 2 cm",
+    "stock": 15
+  },
+  {
+    "productId": 54,
+    "name": "Desk Memo Block",
+    "category": "stationery",
+    "price": 289,
+    "description": "A stack of unruled sheets for lists and quick notes.",
+    "material": "Recycled paper",
+    "dimensions": "9 × 9 × 4 cm",
+    "stock": 19
+  },
+  {
+    "productId": 55,
+    "name": "Refillable Fountain Pen",
+    "category": "stationery",
+    "price": 899,
+    "description": "A matte fountain pen with a fine nib and converter.",
+    "material": "Aluminium and stainless steel",
+    "dimensions": "14 cm",
+    "stock": 6
+  },
+  {
+    "productId": 56,
+    "name": "Bamboo Drawer Divider Set",
+    "category": "desk-organisation",
+    "price": 649,
+    "description": "Two spring-loaded dividers for sorting a desk drawer.",
+    "material": "Bamboo and steel",
+    "dimensions": "28–42 × 6 cm each",
+    "stock": 8
+  },
+  {
+    "productId": 57,
+    "name": "Leather Cable Wrap Set",
+    "category": "desk-organisation",
+    "price": 299,
+    "description": "Three snap wraps that keep coiled cords tidy.",
+    "material": "Leather and brass",
+    "dimensions": "9 × 2 cm each",
+    "stock": 17
+  },
+  {
+    "productId": 58,
+    "name": "Slim Laptop Riser",
+    "category": "desk-organisation",
+    "price": 1299,
+    "description": "An angled stand that leaves room for a keyboard beneath.",
+    "material": "Powder-coated steel",
+    "dimensions": "24 × 23 × 12 cm",
+    "stock": 7
+  },
+  {
+    "productId": 59,
+    "name": "Bamboo Keyboard Tray",
+    "category": "desk-organisation",
+    "price": 1099,
+    "description": "A low tray with a lip for a compact keyboard.",
+    "material": "Bamboo",
+    "dimensions": "34 × 14 × 3 cm",
+    "stock": 6
+  },
+  {
+    "productId": 60,
+    "name": "Desktop Pegboard",
+    "category": "desk-organisation",
+    "price": 1199,
+    "description": "A freestanding board with movable hooks for small tools.",
+    "material": "Birch plywood and steel",
+    "dimensions": "30 × 35 × 13 cm",
+    "stock": 5
+  },
+  {
+    "productId": 61,
+    "name": "Felt Drawer Insert",
+    "category": "desk-organisation",
+    "price": 499,
+    "description": "A soft insert with three sections for desk accessories.",
+    "material": "Wool-blend felt",
+    "dimensions": "28 × 18 × 4 cm",
+    "stock": 11
+  },
+  {
+    "productId": 62,
+    "name": "Mesh Magazine File",
+    "category": "desk-organisation",
+    "price": 549,
+    "description": "An upright holder with an open front for easy access.",
+    "material": "Powder-coated steel",
+    "dimensions": "10 × 25 × 30 cm",
+    "stock": 9
+  },
+  {
+    "productId": 63,
+    "name": "Cork Cable Dock",
+    "category": "desk-organisation",
+    "price": 349,
+    "description": "A weighted dock with grooves that keep cables within reach.",
+    "material": "Cork and steel",
+    "dimensions": "9 × 4 × 2.5 cm",
+    "stock": 11
+  },
+  {
+    "productId": 64,
+    "name": "Under-Desk Headphone Hook",
+    "category": "desk-organisation",
+    "price": 399,
+    "description": "A curved hook with a clamp for the edge of a desk.",
+    "material": "Aluminium and silicone",
+    "dimensions": "10 × 4 × 8 cm",
+    "stock": 13
+  },
+  {
+    "productId": 65,
+    "name": "Sliding-Lid Desk Box",
+    "category": "desk-organisation",
+    "price": 799,
+    "description": "A shallow box that keeps spare leads and clips out of sight.",
+    "material": "Ash wood",
+    "dimensions": "22 × 12 × 6 cm",
+    "stock": 8
+  },
+  {
+    "productId": 66,
+    "name": "Note Card Stand",
+    "category": "desk-organisation",
+    "price": 279,
+    "description": "A grooved wooden stand that keeps a note upright.",
+    "material": "Beech wood",
+    "dimensions": "9 × 3 × 2 cm",
+    "stock": 15
+  },
+  {
+    "productId": 67,
+    "name": "Desktop Drawer Unit",
+    "category": "desk-organisation",
+    "price": 1499,
+    "description": "Two shallow drawers for pens and small accessories.",
+    "material": "Birch plywood",
+    "dimensions": "25 × 18 × 13 cm",
+    "stock": 5
+  },
+  {
+    "productId": 68,
+    "name": "Cable Management Sleeve",
+    "category": "desk-organisation",
+    "price": 449,
+    "description": "A zippered sleeve that bundles cords behind a desk.",
+    "material": "Polyester",
+    "dimensions": "90 × 4 cm",
+    "stock": 12
+  },
+  {
+    "productId": 69,
+    "name": "Metal Book Rack",
+    "category": "desk-organisation",
+    "price": 699,
+    "description": "A slanted rack for manuals and frequently used notebooks.",
+    "material": "Powder-coated steel",
+    "dimensions": "25 × 18 × 16 cm",
+    "stock": 7
+  },
+  {
+    "productId": 70,
+    "name": "Felt Tech Pouch",
+    "category": "desk-organisation",
+    "price": 529,
+    "description": "A padded pouch with pockets for a small charger and cables.",
+    "material": "Wool-blend felt and nylon",
+    "dimensions": "19 × 12 × 4 cm",
+    "stock": 9
+  },
+  {
+    "productId": 71,
+    "name": "Porcelain Cappuccino Cup",
+    "category": "drinkware",
+    "price": 699,
+    "description": "A broad cup with a matching saucer for milk coffees.",
+    "material": "Porcelain",
+    "dimensions": "220 mL; saucer 15 cm",
+    "stock": 9
+  },
+  {
+    "productId": 72,
+    "name": "Double-Wall Glass Mug",
+    "category": "drinkware",
+    "price": 749,
+    "description": "A clear handled mug with two walls for hot drinks.",
+    "material": "Borosilicate glass",
+    "dimensions": "300 mL",
+    "stock": 8
+  },
+  {
+    "productId": 73,
+    "name": "Stainless Steel Water Bottle",
+    "category": "drinkware",
+    "price": 1199,
+    "description": "A matte steel bottle with a screw cap and carry loop.",
+    "material": "Stainless steel and silicone",
+    "dimensions": "650 mL",
+    "stock": 12
+  },
+  {
+    "productId": 74,
+    "name": "Glass Infuser Bottle",
+    "category": "drinkware",
+    "price": 1099,
+    "description": "A glass bottle with a removable basket for loose-leaf tea.",
+    "material": "Borosilicate glass and stainless steel",
+    "dimensions": "450 mL",
+    "stock": 7
+  },
+  {
+    "productId": 75,
+    "name": "Enamel Camping Mug",
+    "category": "drinkware",
+    "price": 549,
+    "description": "A lightweight mug with an enamel finish and rolled rim.",
+    "material": "Enamel-coated steel",
+    "dimensions": "350 mL",
+    "stock": 14
+  },
+  {
+    "productId": 76,
+    "name": "Short Cocktail Glass Set",
+    "category": "drinkware",
+    "price": 799,
+    "description": "Two low glasses with thick bases for drinks over ice.",
+    "material": "Soda-lime glass",
+    "dimensions": "280 mL each",
+    "stock": 8
+  },
+  {
+    "productId": 77,
+    "name": "Ceramic Matcha Bowl",
+    "category": "drinkware",
+    "price": 949,
+    "description": "A wide bowl with room to whisk matcha by hand.",
+    "material": "Stoneware",
+    "dimensions": "400 mL",
+    "stock": 6
+  },
+  {
+    "productId": 78,
+    "name": "Mini Milk Pitcher",
+    "category": "drinkware",
+    "price": 499,
+    "description": "A small stainless steel pitcher with a narrow pouring spout.",
+    "material": "Stainless steel",
+    "dimensions": "150 mL",
+    "stock": 10
+  },
+  {
+    "productId": 79,
+    "name": "Recycled Glass Jug",
+    "category": "drinkware",
+    "price": 1099,
+    "description": "A slightly green-tinted pitcher with a loop handle.",
+    "material": "Recycled glass",
+    "dimensions": "1.2 L",
+    "stock": 6
+  },
+  {
+    "productId": 80,
+    "name": "Glass Straw Set",
+    "category": "drinkware",
+    "price": 299,
+    "description": "Four reusable glass straws with a cleaning brush.",
+    "material": "Borosilicate glass and nylon",
+    "dimensions": "20 cm per straw",
+    "stock": 18
+  },
+  {
+    "productId": 81,
+    "name": "Stackable Tea Cups",
+    "category": "drinkware",
+    "price": 899,
+    "description": "Three compact handleless cups that nest on a shelf.",
+    "material": "Porcelain",
+    "dimensions": "180 mL each",
+    "stock": 8
+  },
+  {
+    "productId": 82,
+    "name": "Ceramic Coffee Dripper Set",
+    "category": "drinkware",
+    "price": 1199,
+    "description": "A ribbed pour-over cone with a matching coffee server.",
+    "material": "Stoneware and borosilicate glass",
+    "dimensions": "500 mL server",
+    "stock": 5
+  },
+  {
+    "productId": 83,
+    "name": "Vacuum Flask",
+    "category": "drinkware",
+    "price": 1399,
+    "description": "A narrow insulated flask with a lid that doubles as a cup.",
+    "material": "Stainless steel and silicone",
+    "dimensions": "500 mL",
+    "stock": 7
+  },
+  {
+    "productId": 84,
+    "name": "Ceramic Lidded Tea Mug",
+    "category": "drinkware",
+    "price": 899,
+    "description": "A generous mug with a removable infuser and matching lid.",
+    "material": "Stoneware and stainless steel",
+    "dimensions": "380 mL",
+    "stock": 9
+  },
+  {
+    "productId": 85,
+    "name": "Hobnail Glass Goblet",
+    "category": "drinkware",
+    "price": 549,
+    "description": "A short-stemmed glass with a raised dot texture.",
+    "material": "Soda-lime glass",
+    "dimensions": "270 mL",
+    "stock": 11
+  },
+  {
+    "productId": 86,
+    "name": "Terracotta Arch Sculpture",
+    "category": "small-decor",
+    "price": 799,
+    "description": "A small freestanding arch with a warm matte finish.",
+    "material": "Terracotta",
+    "dimensions": "15 × 5 × 13 cm",
+    "stock": 7
+  },
+  {
+    "productId": 87,
+    "name": "Ribbed Ceramic Vase",
+    "category": "small-decor",
+    "price": 1099,
+    "description": "A tall ribbed vase for a few branches or stems.",
+    "material": "Ceramic",
+    "dimensions": "11 × 24 cm",
+    "stock": 6
+  },
+  {
+    "productId": 88,
+    "name": "Woven Wall Hanging",
+    "category": "small-decor",
+    "price": 899,
+    "description": "A cotton weave hung from a smooth wooden dowel.",
+    "material": "Cotton and beech wood",
+    "dimensions": "25 × 35 cm",
+    "stock": 5
+  },
+  {
+    "productId": 89,
+    "name": "Brass Taper Candle Holder",
+    "category": "small-decor",
+    "price": 599,
+    "description": "A brushed holder with a wide base for a single taper.",
+    "material": "Brass",
+    "dimensions": "8 × 9 cm",
+    "stock": 9
+  },
+  {
+    "productId": 90,
+    "name": "Marble Ring Dish",
+    "category": "small-decor",
+    "price": 649,
+    "description": "A shallow stone dish for rings and small jewellery.",
+    "material": "Marble",
+    "dimensions": "10 × 10 × 2 cm",
+    "stock": 8
+  },
+  {
+    "productId": 91,
+    "name": "Wooden Bead Garland",
+    "category": "small-decor",
+    "price": 449,
+    "description": "A short garland with natural beads and cotton tassels.",
+    "material": "Beech wood and cotton",
+    "dimensions": "65 cm",
+    "stock": 12
+  },
+  {
+    "productId": 92,
+    "name": "Pressed Leaf Frame",
+    "category": "small-decor",
+    "price": 799,
+    "description": "A pressed botanical leaf between two clear panes.",
+    "material": "Dried leaf, glass and brass",
+    "dimensions": "15 × 20 cm",
+    "stock": 6
+  },
+  {
+    "productId": 93,
+    "name": "Ceramic Incense Holder",
+    "category": "small-decor",
+    "price": 399,
+    "description": "A narrow glazed tray with a hole for one incense stick.",
+    "material": "Stoneware",
+    "dimensions": "20 × 4 × 2 cm",
+    "stock": 10
+  },
+  {
+    "productId": 94,
+    "name": "Smoked Glass Votive",
+    "category": "small-decor",
+    "price": 449,
+    "description": "A tinted glass holder that softens the light of a tealight.",
+    "material": "Glass",
+    "dimensions": "7 × 8 cm",
+    "stock": 11
+  },
+  {
+    "productId": 95,
+    "name": "Woven Table Runner",
+    "category": "small-decor",
+    "price": 999,
+    "description": "A textured runner in warm ivory with short fringed ends.",
+    "material": "Cotton and jute",
+    "dimensions": "35 × 140 cm",
+    "stock": 7
+  },
+  {
+    "productId": 96,
+    "name": "Brass Wall Hook",
+    "category": "small-decor",
+    "price": 369,
+    "description": "A curved hook with a small round mounting plate.",
+    "material": "Brass",
+    "dimensions": "4 × 7 × 4 cm",
+    "stock": 13
+  },
+  {
+    "productId": 97,
+    "name": "Pebble Paperweight",
+    "category": "small-decor",
+    "price": 549,
+    "description": "A smooth oval stone sized for a shelf or stack of papers.",
+    "material": "Natural stone",
+    "dimensions": "7 × 5 × 3 cm",
+    "stock": 9
+  },
+  {
+    "productId": 98,
+    "name": "Linen Lampshade",
+    "category": "small-decor",
+    "price": 1299,
+    "description": "A small drum shade with an unbleached linen exterior.",
+    "material": "Linen and steel",
+    "dimensions": "22 × 17 cm",
+    "stock": 5
+  },
+  {
+    "productId": 99,
+    "name": "Ceramic Wall Tile",
+    "category": "small-decor",
+    "price": 599,
+    "description": "A small relief tile with a hanging slot on the back.",
+    "material": "Glazed ceramic",
+    "dimensions": "12 × 12 cm",
+    "stock": 8
+  },
+  {
+    "productId": 100,
+    "name": "Small Round Wall Mirror",
+    "category": "small-decor",
+    "price": 1199,
+    "description": "A compact mirror with a thin natural-wood frame.",
+    "material": "Glass and oak",
+    "dimensions": "24 cm diameter",
+    "stock": 6
+  }
+]

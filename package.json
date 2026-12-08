@@ -1,0 +1,11 @@
+{
+  "name": "pebble-and-paper",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "npm --prefix client ci --include=dev && npm --prefix client run build && npm --prefix server ci --include=dev && npm --prefix server run build",
+    "start": "node server/dist/index.js"
+  }
+}
